@@ -1,1 +1,2 @@
-![https://github.com/ralfyang/klevr/blob/master/src/master_election.png](https://youtu.be/6-fV-ubTwXw)
+* [![Image click to Youtube](https://github.com/ralfyang/klevr/blob/master/src/master_election.png)](https://youtu.be/6-fV-ubTwXw)
+[![Diagram Overview](./src/Klevr_diagram_overview.png)](https://youtu.be/o_Ua3WhAPaU)
