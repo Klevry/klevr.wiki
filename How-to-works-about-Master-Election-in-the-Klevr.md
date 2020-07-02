@@ -1,1 +1,1 @@
-https://github.com/ralfyang/klevr/blob/master/src/master_election.png
+![https://github.com/ralfyang/klevr/blob/master/src/master_election.png](https://youtu.be/6-fV-ubTwXw)
