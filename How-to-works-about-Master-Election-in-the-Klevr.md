@@ -1,0 +1,1 @@
+https://github.com/ralfyang/klevr/blob/master/src/master_election.png
